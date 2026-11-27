@@ -2,6 +2,8 @@
 
 ## 1.1, 27.11.2026, unveröffentlichter Entwurf
 
+- Folgepakete in der Veröffentlichungsreihenfolge verlinkt. Herkunft auf README und Webseite vereinheitlicht, Impressum und Datenschutz direkt verlinkt.
+- Browser-Start nennt Pause und Stopp ausdrücklich. Bauanleitung ergänzt Versionswechsel, Prüfsummenabgleich und die Grenze der Download-Messung.
 - Runde 2: direkter Browser-Start, ZIP-Bau ohne vorhandene Zielarchive, ausdrücklicher Antigravity-Wiedereinstieg, Leseprobe im Zuckerl-Labor und Gegenprüfung vor dem Programmlauf.
 - Tour und Quests nennen keine ungemessenen Dauern. Kursname durch neutrale Herkunft ersetzt; technischer Archivname bleibt kompatibel.
 

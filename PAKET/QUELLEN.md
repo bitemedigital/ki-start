@@ -22,3 +22,7 @@ Am 27.11.2026 erneut geöffnet: OpenAI Pricing, App, Windows und Permissions, eu
 ## Was damit noch nicht getestet ist
 
 Quellenprüfung belegt die Anleitung, keinen Durchlauf auf deinem Gerät. Die Fassung 1.1 braucht vor Veröffentlichung einen frischen Mensch-Durchlauf auf Mac und Windows: Download, Entpacken, richtiger Arbeitsordner, erste Fragen, Pause und Wiedereinstieg. Auch Antigravity und Claude Desktop wurden für 1.1 nicht vollständig durchgeklickt. Die Gratis-Fassung braucht einen eigenen Durchlauf in einem berechtigten Konto einer minderjährigen Person.
+
+## Links im Fußbereich der Webseite
+
+Am **27.11.2026** im Web geöffnet: [Impressum von biteme.digital](https://ahoi.biteme.digital/legal/impressum), [Datenschutz bei biteme.digital](https://ahoi.biteme.digital/legal/datenschutz) und [Datenschutzerklärung von GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Die Webseite verlinkt diese Seiten direkt. Das prüft die Linkziele; eine rechtliche Prüfung der konkreten GitHub-Pages-Fassung ist damit nicht belegt.

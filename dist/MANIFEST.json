@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "archive": "KI-Start-Talents.zip",
-  "bytes": 72159,
-  "sha256": "5da98357db8fcb559d336cf93f22d7e085d9eb02beabb837571ea27608f04848",
+  "bytes": 72609,
+  "sha256": "8fb8537add58a62e6b5057fb31b741954d191d62c466d7e44db8689d9bc9a922",
   "files": [
     {
       "path": "00_HIER-STARTEN.md",
-      "sha256": "14e036e7aeb62e88a0054b10f82935440f1a45cdb917ebe8f21ec137f5febeab"
+      "sha256": "f60627972d8784bb71c2aae8e1272e06e18890fbe21fc026648646eca53932ba"
     },
     {
       "path": "AGENTS.md",
@@ -14,7 +14,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "a275612c5c8b1f258e68ab8957617b1664bfb752e7dcf5edafc031f5374fd07a"
+      "sha256": "33b1a20c805c562a0c2622aadab31ee1ab4afca7830031033726df1efcfea702"
     },
     {
       "path": "CLAUDE.md",
@@ -34,7 +34,7 @@
     },
     {
       "path": "QUELLEN.md",
-      "sha256": "5471fb1f365391e2061c234726988d93522f8aab4a66505f33a92f2d0821be3b"
+      "sha256": "e40784a3499740c5a9024560a0bbb91430bb279d3fb45631f8c9036a03b29689"
     },
     {
       "path": "SPICKZETTEL.md",

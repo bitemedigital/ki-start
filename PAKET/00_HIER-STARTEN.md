@@ -50,7 +50,12 @@ Deine Dateien liegen bei dir. Was die KI liest, verarbeitet ihr Anbieter. Schrei
 
 ## Wie geht es weiter?
 
-Das Regal: https://github.com/bitemedigital. Bald kommen lern-coach, ki-team und agenten-werkstatt dazu. Dort erscheinen die Links, sobald die Pakete verfügbar sind. Fragen und Kontakt: https://biteme.digital.
+Nach KI-Start folgen diese Pakete. Die Links sind vorgemerkt und können bis zur Veröffentlichung noch ins Leere führen:
+
+1. [lern-coach](https://github.com/bitemedigital/lern-coach): Lernen mit Feedback.
+2. [ki-team](https://github.com/bitemedigital/ki-team) und [agenten-werkstatt](https://github.com/bitemedigital/agenten-werkstatt): mehrere KI-Kollegen und eigene Spezialisten.
+
+Das Regal bündelt die verfügbaren Pakete: https://github.com/bitemedigital. Fragen und Kontakt: https://biteme.digital.
 
 ## Für die KI nach dem ausdrücklichen Startauftrag
 
