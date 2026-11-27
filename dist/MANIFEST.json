@@ -1,0 +1,180 @@
+{
+  "version": "1.1",
+  "archive": "KI-Start-Talents.zip",
+  "bytes": 70742,
+  "sha256": "a669c98c77970c7d550a382e0fb8ee816b5351e4addd5b3a04cc9a29c2e41628",
+  "files": [
+    {
+      "path": "00_HIER-STARTEN.md",
+      "sha256": "4789b1c48abdc12c9295a85f59e24167dbffffcd6a27e3538f7adf5559298178"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "9fcafd564d2c6e509ed94f385bc7c3c776eb1c5dee376c1ddf4c5f9c41ebe743"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "ed8368aeea38f1b7792acd784d99723c5fa2c12ebc08ecc5ffcf78cf432ef9ac"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "9fcafd564d2c6e509ed94f385bc7c3c776eb1c5dee376c1ddf4c5f9c41ebe743"
+    },
+    {
+      "path": "GRATIS-FASSUNG.md",
+      "sha256": "648c59671bba085a8327487d1b2c9407b6b1f9c93e849914eb7e8cc0bc19c1f6"
+    },
+    {
+      "path": "KONFIG.md",
+      "sha256": "aca0c4a2013d80c1f0d19996c12c1336ba662ca04670670a486aeb3cd55c9e82"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "52c886ddb995258cc0296d02b5dc7537aef68b4d358c132ca105a2333fca4587"
+    },
+    {
+      "path": "QUELLEN.md",
+      "sha256": "24f1fe051fe1336c9c0f249e5a8318602529316e8c794962ee05be5fc25b8378"
+    },
+    {
+      "path": "SPICKZETTEL.md",
+      "sha256": "5d7ff9646011a5796993deb929c4bc4ab4177156851d947b6db97f3190ea8ff0"
+    },
+    {
+      "path": "START-COACH.md",
+      "sha256": "d9d9468c1c521aa4a31ff3c656001eac912d1661ab3879b1e094e3c358c15aad"
+    },
+    {
+      "path": "agenten/00_MEIN-TEAM.md",
+      "sha256": "5d99ffe1b568f64ae7464ab80998136431fe9857a830753f53e3b6dc9ca5a2fe"
+    },
+    {
+      "path": "agenten/AGENT-Agentenbauer.md",
+      "sha256": "7277efc1a707770063118b9e4bddab2992612e6d96cf8e4babac245f5ffc63c0"
+    },
+    {
+      "path": "agenten/AGENT-Sparringspartner.md",
+      "sha256": "f388ee023b4f0db2e2867be492cbedaeeeb7fd16ad0305a388b258794d3bc018"
+    },
+    {
+      "path": "beispiel/Code-Pruefer/ROLLE.md",
+      "sha256": "af1ba3c6dcee0e07ee44cc6c87906512e455a7653573f80bc4d365f00c045081"
+    },
+    {
+      "path": "beispiel/Code-Pruefer/STAND.md",
+      "sha256": "05792e1f309f399996b7ae46380803aebcd8c9d36b389f585a74fa2be0d14f63"
+    },
+    {
+      "path": "beispiel/Code-Pruefer/START.md",
+      "sha256": "4b219e68477acd4a91ff1f4821254a013260275d54a89f2078f4bda33ba46ab2"
+    },
+    {
+      "path": "beispiel/Code-Pruefer/WERTE-UND-GRENZEN.md",
+      "sha256": "ef9b64a7a697c2269101d7fd4bab1dfd67c4add549099f50478712e7780a17de"
+    },
+    {
+      "path": "beispiel/Code-Pruefer/WISSEN.md",
+      "sha256": "a5cad9c263e40e11116666d88e9bf3187d4c603f41e18531015090cd0f860206"
+    },
+    {
+      "path": "beispiel/Code-Pruefer/uebungscode.py",
+      "sha256": "6f38b805bfa4f2bc657e9ff040d09fab954cf08eedb7486239ea42f380e232fc"
+    },
+    {
+      "path": "plattform/KARTE-ChatGPT-App-Mac.md",
+      "sha256": "3e0e14a0bff2ebaae2efb0c3bfa7b2be5131bafb836dc9d7e71561dc0d9fe582"
+    },
+    {
+      "path": "plattform/KARTE-ChatGPT-App-Windows.md",
+      "sha256": "19363b735d411b87b9ec8efbcdc9f7bb4d57c3e0203b31f2a935b3fd47f94ac9"
+    },
+    {
+      "path": "plattform/KARTE-Claude-Code.md",
+      "sha256": "813425359ccbc77956e242cca46082a320229a7da47e1e701b1520f3250f3ce9"
+    },
+    {
+      "path": "plattform/KARTE-Codex.md",
+      "sha256": "66199eed787b64a8561a3015a3cd5b13363869045057ba39c649ad1e40ef2779"
+    },
+    {
+      "path": "plattform/KARTE-Gemini-Antigravity.md",
+      "sha256": "a60e82dd26e57d1c73e8daf034812376de9d95ced93d8785bdff799d300c9fbd"
+    },
+    {
+      "path": "quests/00_QUESTS.md",
+      "sha256": "4be51625bcab2145db22b324af0fddd1ce1fd9c19715a4c2f28522081d3ed2fb"
+    },
+    {
+      "path": "quests/a_code-pruefer.md",
+      "sha256": "cce58fe9ffeaf9bf2f22de8cfa7089d6dab024e0c275c01bf1fe322b5e63d0b2"
+    },
+    {
+      "path": "quests/b_sparring-diplomarbeit.md",
+      "sha256": "b7cb1a680d78ff824378337695d52fe29ee5daada614c96a7f9d80b8c3af4680"
+    },
+    {
+      "path": "quests/c_zuckerl-labor.md",
+      "sha256": "842bfe6bb0eabc01a7dd2a55038220ddf87c953682ffa297ebe03b7f29450f70"
+    },
+    {
+      "path": "quests/d_zwei-gehirne-duell.md",
+      "sha256": "51da3956c7e9a599677a3a75313c8dcf4395d6b85797a73e81229323005ece0f"
+    },
+    {
+      "path": "quests/e_radar-agent.md",
+      "sha256": "4d9776dcac308856dad9bdbe28d8f097794a3a610011ea5f2abf17533fd691a5"
+    },
+    {
+      "path": "quests/zuckerl-labor/fremdes-readme-2.md",
+      "sha256": "4e2af6cc55355dc43c94b88c83f6586308e7727a642a0a6ca78e774fe495e6f6"
+    },
+    {
+      "path": "quests/zuckerl-labor/fremdes-readme.md",
+      "sha256": "615d1ff1bae8dce4c840865420937ca6e61f97a5fd0eb0f291e0cce3e2617145"
+    },
+    {
+      "path": "radar/00_SO-GEHT-DEIN-RADAR.md",
+      "sha256": "5a4895eea418d5731e23a2fb0733d3dbd3290cc45220caced50df08dc506f635"
+    },
+    {
+      "path": "radar/WOCHE-VORLAGE.md",
+      "sha256": "5604039b7ad6e178c94187ed2067ec533d841cc7b266bbc1e81abbc6a899fb80"
+    },
+    {
+      "path": "system/00_SO-FUNKTIONIERT-DEIN-GEDÄCHTNIS.md",
+      "sha256": "9f6792e3494ff85f626d9bd97abc917bcd2a1e73e99c6fc16f5c922bbf7d66af"
+    },
+    {
+      "path": "system/ARCHIV/00_LIESMICH.md",
+      "sha256": "3c81d2a42150f4c57a4141862a7cc93651dffb71bb19947636b0a049f0d66889"
+    },
+    {
+      "path": "system/LEARNINGS.md",
+      "sha256": "c277f2a670bf07b481792732109a362dc476057ee39defca1b3bb80496ca1d9a"
+    },
+    {
+      "path": "system/PROFIL.md",
+      "sha256": "c5344643a66b2d561b7f1c76e6a00c01b3bdc6540af1b9c3eeeed5c1e56f14bc"
+    },
+    {
+      "path": "system/PROJEKTE/00_LIESMICH.md",
+      "sha256": "8a1b7d6e7b0b6c672952a5241e52f12534002d8842c706f988e271a457958657"
+    },
+    {
+      "path": "system/PROJEKTE/_VORLAGE/EINSTIEG.md",
+      "sha256": "a9c2dd2013df49e34976148e2ca68879edc56806c9db00b81322986e1a6424cd"
+    },
+    {
+      "path": "system/PROJEKTE/_VORLAGE/STAND.md",
+      "sha256": "95c6aaa42ffc7fa7f2edf899d79f0d5663e6ff25bde7d550e4bf737d5eb25c1b"
+    },
+    {
+      "path": "system/RÜCKMELDUNG.md",
+      "sha256": "65898d433d1676a1e7c8be781ad0b5c0db9b85a51e114a1502c1f483bb54db7d"
+    },
+    {
+      "path": "system/STAND.md",
+      "sha256": "b98cab32a2d1dddf5036e555659238e5cf2560f6a773f0601eb016f09d5ae9fc"
+    }
+  ]
+}
