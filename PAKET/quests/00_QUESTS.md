@@ -1,16 +1,18 @@
 # Quests: direkt bauen
 
-> **Für dich:** Jede Quest ist ein kleiner Bau mit echtem Ergebnis. Am Ende steht immer eine Übergabe und mindestens ein Learning, damit dein System beim nächsten Mal schlauer startet.
+> **Für dich:** Jede Quest ist ein kleiner Bau mit echtem Ergebnis. Am Ende steht eine Übergabe. Eine Regel aus deinen Fehlern kommt nach deinem Ja dazu; du kannst sie auch ablehnen.
 >
 > Starten: Fenster in diesem Ordner öffnen und schreiben: `Lies quests/<Datei> und folge der Anleitung darin.` Im Bau-Weg startet dein Coach die Quest für dich.
 
-| Quest | Datei | Dauer | Was du danach hast |
-|---|---|---|---|
-| **a) Code-Prüfer** | `quests/a_code-pruefer.md` | ca. 15 Min | Einen Agenten, der deinen Code liest, die drei größten Schwachstellen findet und nichts verändert. |
-| **b) Sparring für Diplomarbeit oder Matura** | `quests/b_sparring-diplomarbeit.md` | ca. 20 Min | Eine geschärfte Forschungsfrage, die drei härtesten Prüferfragen und einen Plan mit drei Etappen. |
-| **c) Zuckerl-Labor** | `quests/c_zuckerl-labor.md` | ca. 20 Min | Du hast selbst gesehen, wie eine versteckte Anweisung in fremdem Text wirkt, und hast eine eigene Regel dagegen. |
-| **d) Zwei-Gehirne-Duell** | `quests/d_zwei-gehirne-duell.md` | ca. 25 Min | Ein kleines Programm von Modell A, geprüft von Modell B, mit Prüfbericht. |
-| **e) Radar-Agent** | `quests/e_radar-agent.md` | ca. 15 Min | Deinen eigenen Radar-Agenten und deine erste Radar-Woche mit genau einem Hebel. |
+| Quest | Datei | Was du danach hast |
+|---|---|---|
+| **a) Code-Prüfer** | `quests/a_code-pruefer.md` | Einen Agenten, der deinen Code liest, die drei größten Schwachstellen findet und nichts verändert. |
+| **b) Sparring für Diplomarbeit oder Matura** | `quests/b_sparring-diplomarbeit.md` | Eine geschärfte Forschungsfrage, die drei härtesten Prüferfragen und einen Plan mit drei Etappen. |
+| **c) Zuckerl-Labor** | `quests/c_zuckerl-labor.md` | Du hast selbst gesehen, wie eine versteckte Anweisung in fremdem Text wirkt, und hast eine eigene Regel dagegen. |
+| **d) Zwei-Gehirne-Duell** | `quests/d_zwei-gehirne-duell.md` | Ein kleines Programm von Modell A, geprüft von Modell B, mit Prüfbericht. |
+| **e) Radar-Agent** | `quests/e_radar-agent.md` | Deinen eigenen Radar-Agenten und deine erste Radar-Woche mit genau einem Hebel. |
+
+Die Dauer hängt von dir, deiner App und der Aufgabe ab. Sie wurde für diese Fassung noch nicht gemessen.
 
 Keine Ahnung, womit anfangen? Nimm **c**. Danach weißt du, warum dieser Ordner Regeln hat.
 

@@ -1,6 +1,6 @@
 # QUEST b: Sparring für Diplomarbeit oder Matura
 
-> **Für dich:** Dein Sparringspartner nimmt dein Thema auseinander, bevor es ein Prüfer tut. Er schreibt **nicht** deine Arbeit. Er stellt die unbequemen Fragen, damit du sie selbst gut beantworten kannst. Dauer: ca. 20 Minuten.
+> **Für dich:** Dein Sparringspartner nimmt dein Thema auseinander, bevor es ein Prüfer tut. Er schreibt **nicht** deine Arbeit. Er stellt die unbequemen Fragen, damit du sie selbst gut beantworten kannst.
 >
 > Start: `Lies quests/b_sparring-diplomarbeit.md und folge der Anleitung darin.`
 

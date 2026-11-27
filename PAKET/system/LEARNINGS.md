@@ -1,6 +1,6 @@
 # LEARNINGS: was nie wieder passieren soll
 
-> Jede Sitzung liest diese Datei zu Beginn. Ein Fehler, den du aufschreibst, passiert dir nie wieder. Einer, den du nicht aufschreibst, jede Woche.
+> Jede Sitzung liest diese Datei zu Beginn. Ein aufgeschriebener Fehler lässt sich beim nächsten Mal leichter vermeiden.
 
 **Format, eine Zeile pro Regel:** `- JJJJ-MM-TT · Die Regel in einem Satz · was passiert ist, ganz kurz`
 

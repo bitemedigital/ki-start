@@ -2,7 +2,7 @@
 
 Du musst nicht alles lesen, was jede Woche über KI erscheint. Du brauchst ein System, das mitliest und dir sagt, was davon für **dich** zählt.
 
-## Einmal pro Woche, rund 15 Minuten
+## Einmal pro Woche
 
 1. Kopier `WOCHE-VORLAGE.md` und nenn die Kopie nach dem Muster `JJJJ-MM-TT_Radar`, zum Beispiel `2026-11-09_Radar`.
 2. Trag ein: **drei Videos** von YouTube, die du diese Woche gesehen hast oder sehen willst, mit je einem Satz, was drin war. Dazu **eine GitHub-Liste oder ein Repo**, das dir aufgefallen ist, mit einem Satz, warum.

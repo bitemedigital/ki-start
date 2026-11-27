@@ -1,6 +1,6 @@
 # QUEST e: Radar-Agent
 
-> **Für dich:** In KI ändert sich jede Woche etwas. Niemand kann alles lesen. Dein Radar-Agent macht daraus eine feste Routine: einmal pro Woche GitHub-Trending und drei Videos, und am Ende genau **ein** Hebel, den du in dieser Woche ausprobierst. Dauer: ca. 15 Minuten.
+> **Für dich:** In KI ändert sich jede Woche etwas. Niemand kann alles lesen. Dein Radar-Agent macht daraus eine feste Routine: einmal pro Woche GitHub-Trending und drei Videos, und am Ende genau **ein** Hebel, den du in dieser Woche ausprobierst.
 >
 > Start: `Lies quests/e_radar-agent.md und folge der Anleitung darin.`
 

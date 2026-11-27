@@ -41,7 +41,7 @@ Neues Fenster im selben Ordner, dann:
 - `system/LEARNINGS.md`: deine Regeln aus Fehlern. Jede Sitzung liest sie zuerst.
 - `radar/`: deine Wochenernte.
 - `system/PROJEKTE/<Thema>/`: `EINSTIEG.md` und `STAND.md` pro Projekt.
-- `AGENTS.md` / `CLAUDE.md`: Dauer-Anweisungen, werden automatisch gelesen.
+- `AGENTS.md` / `CLAUDE.md`: Dauer-Anweisungen für Codex und Claude Code. In Antigravity vor jedem neuen Chat ausdrücklich laden: `Lies AGENTS.md und system/STAND.md. Antworte nur mit dem Stand: Wo stehen wir?`
 - `quests/`: kleine Bau-Aufträge. Start: `Lies quests/00_QUESTS.md.`
 
 ## Git als Gedächtnis (freiwillig)
@@ -57,7 +57,7 @@ Keine echten Personendaten anderer Menschen, keine fremden Prüfungs- oder Falld
 
 ## Herkunft
 
-Gebaut für die Teilnehmenden von Talents for IT-Future 2026 von Jürgen Bogner, biteme.digital, Oktober 2026. Teilt es gern.
+Gebaut für Schule, Studium und eigene Projekte von Jürgen Bogner, biteme.digital, Oktober 2026. Teilt es gern.
 
 ## Und wenn etwas schwammig wird
 Das ist kein Defekt, das ist das volle Kontextfenster. `Übergabe.` sagen, neues Fenster, `Wo stehen wir?`, weiter.

@@ -31,7 +31,7 @@ Du siehst eventuell Befehlszeilen, mit denen die KI Dateien liest. Du musst dies
 
 ## So arbeitet dein Coach
 
-Er fragt zuerst: geführte Tour oder direkt eine kleine Bauaufgabe? Das Werkzeug nennt er selbst, wenn er es sicher kennt. Mit **„Pause“** sichert er deinen Fortschritt. Mit **„Stopp“** schreibt er nichts mehr. Für den Wiedereinstieg startest du im selben Projekt ein neues Gespräch und fragst **„Wo stehen wir?“**
+Er fragt zuerst: geführte Tour oder direkt eine kleine Bauaufgabe? Das Werkzeug nennt er selbst, wenn er es sicher kennt. Mit **„Pause“** sichert er deinen Fortschritt. Mit **„Stopp“** schreibt er nichts mehr. Für den Wiedereinstieg startest du im selben Projekt ein neues Gespräch und fragst **„Wo stehen wir?“** In Antigravity lädst du vorher ausdrücklich: `Lies AGENTS.md und system/STAND.md. Antworte nur mit dem Stand: Wo stehen wir?`
 
 | Datei oder Ordner | Wofür |
 |---|---|

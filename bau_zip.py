@@ -15,7 +15,8 @@ def build():
     for name in ("LICENSE", "QUELLEN.md", "CHANGELOG.md"):
         content = (ROOT / name).read_bytes()
         target = PACKAGE / name
-        target.read_bytes()
+        if target.exists():
+            target.read_bytes()
         target.write_bytes(content)
     files = []
     seen = set()
@@ -50,7 +51,9 @@ def build():
             output.writestr(entry, content)
     payload = archive.read_bytes()
     public_archive = ROOT / "docs" / archive.name
-    public_archive.read_bytes()
+    public_archive.parent.mkdir(exist_ok=True)
+    if public_archive.exists():
+        public_archive.read_bytes()
     public_archive.write_bytes(payload)
     manifest = {
         "version": VERSION,

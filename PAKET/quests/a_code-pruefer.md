@@ -1,6 +1,6 @@
 # QUEST a: Code-Prüfer
 
-> **Für dich:** Du bekommst einen Prüfer, der Code liest wie ein strenger Kollege beim Code-Review. Er findet die drei größten Schwachstellen und sagt dir, warum. Er ändert **nichts** an deinem Code, das machst du selbst. Dauer: ca. 15 Minuten.
+> **Für dich:** Du bekommst einen Prüfer, der Code liest wie ein strenger Kollege beim Code-Review. Er findet die drei größten Schwachstellen und sagt dir, warum. Er ändert **nichts** an deinem Code, das machst du selbst.
 >
 > Start: `Lies quests/a_code-pruefer.md und folge der Anleitung darin.`
 

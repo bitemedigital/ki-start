@@ -30,13 +30,14 @@ a{color:var(--cy)}
 </head>
 <body>
 <main>
-  <div class="kick">Talents for IT-Future · biteme.digital</div>
+  <div class="kick">KI für Schule und Studium · biteme.digital</div>
   <h1>Dein Gehirn, das mitlernt.</h1>
   <p>Drei KI-Kollegen in einem Ordner: ein <b>Onboarder</b>, der dein System einrichtet, ein <b>Sparringspartner</b>, der dir ehrlich widerspricht, und ein <b>Agentenbauer</b>, mit dem du dir weitere Kollegen baust. Gratis. Teil es gern.</p>
 
   <section class="card" id="mob">
     <h2>Du bist am Handy?</h2>
-    <p>Das Paket läuft am Laptop oder PC. Schick dir den Link jetzt selbst, dann hast du ihn heute Abend.</p>
+    <p>Mit einer Notiz und einem normalen Chat kannst du hier anfangen. Die Ordner-Fassung läuft am Laptop oder PC. Dafür kannst du dir den Link speichern.</p>
+    <a class="btn b1" href="https://github.com/bitemedigital/ki-start/blob/main/PAKET/GRATIS-FASSUNG.md">Gratis-Fassung im Browser öffnen</a>
     <button class="btn b1" id="share">Link an mich schicken</button>
     <a class="btn b2" id="mail" href="#">Per Mail an mich</a>
     <button class="btn b3" id="copy">Link kopieren</button>
@@ -47,7 +48,7 @@ a{color:var(--cy)}
 
   <section class="card" id="desk">
     <h2>Am Laptop: los geht's</h2>
-    <a class="btn b1" href="https://github.com/bitemedigital/ki-start/releases/latest/download/KI-Start-Talents.zip">Startpaket herunterladen (ZIP, 70 KB)</a>
+    <a class="btn b1" href="https://github.com/bitemedigital/ki-start/releases/latest/download/KI-Start-Talents.zip">Startpaket herunterladen (ZIP, 71 KB)</a>
     <ol style="margin-top:16px">
       <li>ZIP entpacken. Du bekommst den Ordner <code>KI-Start-Talents</code>. Auf Windows liegt er oft doppelt drin: nimm den <b>inneren</b>, in dem <code>00_HIER-STARTEN.md</code> liegt.</li>
       <li>Verschiebe den inneren Ordner nach <b>Dokumente</b>. Öffne ihn in der ChatGPT-App als Projekt, wähle <b>Codex</b> und starte darin einen neuen Chat. Die passende Karte liegt im Paket unter <code>plattform/</code>.</li>
@@ -73,9 +74,11 @@ a{color:var(--cy)}
 <script>
 (function(){
   var url="https://bitemedigital.github.io/ki-start/";
-  var mobile=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+  var mobile=window.matchMedia("(max-width: 700px)");
   var mob=document.getElementById("mob"), desk=document.getElementById("desk"), msg=document.getElementById("msg");
-  if(!mobile){ desk.parentNode.insertBefore(desk, mob); }
+  function showDeviceCard(){ mob.hidden=!mobile.matches; desk.hidden=mobile.matches; }
+  showDeviceCard();
+  mobile.addEventListener("change",showDeviceCard);
   document.getElementById("mail").href="mailto:?subject="+encodeURIComponent("KI-Start fürs Laptop")+"&body="+encodeURIComponent("Heute am Laptop öffnen: "+url);
   var share=document.getElementById("share");
   if(!navigator.share){ share.hidden=true; }

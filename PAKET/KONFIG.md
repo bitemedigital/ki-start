@@ -1,6 +1,6 @@
 # KONFIG: dein KI-System
 
-> Fassung für die **Teilnehmenden von Talents for IT-Future 2026**. Gebaut von Jürgen Bogner, biteme.digital, Oktober 2026. Teilt es gern, baut es weiter aus.
+> Fassung für **Schule, Studium und eigene Projekte**. Gebaut von Jürgen Bogner, biteme.digital, Oktober 2026. Teilt es gern, baut es weiter aus.
 >
 > **Paket-Kennung:** `KI-Start-Talents · Version 1.1 · Master v3.2 · 27.11.2026`
 
@@ -54,6 +54,6 @@ Diese vier Namen kommen nicht von uns, sondern vom Werkzeug beziehungsweise von 
 
 ## Warum diese Namen
 
-`AGENTS.md` und `CLAUDE.md` sind die zwei Dateien, die Codex beziehungsweise Claude Code **von selbst lesen**; in Antigravity lädst du `AGENTS.md` ausdrücklich, wenn du sie in diesem Ordner startest. Dein Assistent kennt seine Dauer-Anweisungen also in jeder neuen Sitzung, ohne dass du etwas tust. Beide liegen hier und haben denselben Inhalt, damit das System in beiden Werkzeugen identisch läuft.
+`AGENTS.md` und `CLAUDE.md` sind die zwei Dateien, die Codex beziehungsweise Claude Code **von selbst lesen**; in Antigravity lädst du `AGENTS.md` ausdrücklich, wenn du sie in diesem Ordner startest. In Antigravity gilt das ausdrückliche Laden auch bei jedem Wiedereinstieg; erst danach fragst du nach dem Stand. Beide liegen hier und haben denselben Inhalt, damit das System in beiden Werkzeugen identisch läuft.
 
 `EINSTIEG`, `STAND` und `ARCHIV` sind bewusst klare deutsche Wörter, damit du auf einen Blick weißt, was was ist.

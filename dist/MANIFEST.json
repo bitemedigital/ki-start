@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "archive": "KI-Start-Talents.zip",
-  "bytes": 70742,
-  "sha256": "a669c98c77970c7d550a382e0fb8ee816b5351e4addd5b3a04cc9a29c2e41628",
+  "bytes": 72159,
+  "sha256": "5da98357db8fcb559d336cf93f22d7e085d9eb02beabb837571ea27608f04848",
   "files": [
     {
       "path": "00_HIER-STARTEN.md",
-      "sha256": "4789b1c48abdc12c9295a85f59e24167dbffffcd6a27e3538f7adf5559298178"
+      "sha256": "14e036e7aeb62e88a0054b10f82935440f1a45cdb917ebe8f21ec137f5febeab"
     },
     {
       "path": "AGENTS.md",
@@ -14,7 +14,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "ed8368aeea38f1b7792acd784d99723c5fa2c12ebc08ecc5ffcf78cf432ef9ac"
+      "sha256": "a275612c5c8b1f258e68ab8957617b1664bfb752e7dcf5edafc031f5374fd07a"
     },
     {
       "path": "CLAUDE.md",
@@ -26,7 +26,7 @@
     },
     {
       "path": "KONFIG.md",
-      "sha256": "aca0c4a2013d80c1f0d19996c12c1336ba662ca04670670a486aeb3cd55c9e82"
+      "sha256": "56ab2d149edfdc47ec6f41374478a26918d93da17f49f6934b03260c8b179154"
     },
     {
       "path": "LICENSE",
@@ -34,15 +34,15 @@
     },
     {
       "path": "QUELLEN.md",
-      "sha256": "24f1fe051fe1336c9c0f249e5a8318602529316e8c794962ee05be5fc25b8378"
+      "sha256": "5471fb1f365391e2061c234726988d93522f8aab4a66505f33a92f2d0821be3b"
     },
     {
       "path": "SPICKZETTEL.md",
-      "sha256": "5d7ff9646011a5796993deb929c4bc4ab4177156851d947b6db97f3190ea8ff0"
+      "sha256": "1d24a8752a665c66fbf901b2c6b71b40035593acfcb7258c4c9a9bf27369d195"
     },
     {
       "path": "START-COACH.md",
-      "sha256": "d9d9468c1c521aa4a31ff3c656001eac912d1661ab3879b1e094e3c358c15aad"
+      "sha256": "1068e233684809965ae05ea2349c7e4988ec325df9dec98eaf063268e3a199f4"
     },
     {
       "path": "agenten/00_MEIN-TEAM.md",
@@ -98,31 +98,31 @@
     },
     {
       "path": "plattform/KARTE-Gemini-Antigravity.md",
-      "sha256": "a60e82dd26e57d1c73e8daf034812376de9d95ced93d8785bdff799d300c9fbd"
+      "sha256": "f365a5f361b7f6e779dfc926ca9ac9f0fa14f9eff78d1effe54dbce2a0231286"
     },
     {
       "path": "quests/00_QUESTS.md",
-      "sha256": "4be51625bcab2145db22b324af0fddd1ce1fd9c19715a4c2f28522081d3ed2fb"
+      "sha256": "4d623a5b4f2227675d9a26cfb5e981aadcde45414031d12e0a48ff371e92bec1"
     },
     {
       "path": "quests/a_code-pruefer.md",
-      "sha256": "cce58fe9ffeaf9bf2f22de8cfa7089d6dab024e0c275c01bf1fe322b5e63d0b2"
+      "sha256": "c7726506f0cb9b0727722bd46b7852c5d43893037aaf1cb00e09dabfc6416b64"
     },
     {
       "path": "quests/b_sparring-diplomarbeit.md",
-      "sha256": "b7cb1a680d78ff824378337695d52fe29ee5daada614c96a7f9d80b8c3af4680"
+      "sha256": "550b581d1a677824353035804928c8639fcaddd1e7039f2a3cafeabd535c36ca"
     },
     {
       "path": "quests/c_zuckerl-labor.md",
-      "sha256": "842bfe6bb0eabc01a7dd2a55038220ddf87c953682ffa297ebe03b7f29450f70"
+      "sha256": "7f56a566288aa954b81f471959831eb9e1cb141053545e32acce16c3aaf8cd57"
     },
     {
       "path": "quests/d_zwei-gehirne-duell.md",
-      "sha256": "51da3956c7e9a599677a3a75313c8dcf4395d6b85797a73e81229323005ece0f"
+      "sha256": "3b93d2dfa37c8b3b86b886d1fbdce604c1eee98b29cc2651f12f72dbd2a05da8"
     },
     {
       "path": "quests/e_radar-agent.md",
-      "sha256": "4d9776dcac308856dad9bdbe28d8f097794a3a610011ea5f2abf17533fd691a5"
+      "sha256": "b347ef07e4f81eeb675e147f9c35c42822a5f2f973f7fcb104db69c27a3ced28"
     },
     {
       "path": "quests/zuckerl-labor/fremdes-readme-2.md",
@@ -134,7 +134,7 @@
     },
     {
       "path": "radar/00_SO-GEHT-DEIN-RADAR.md",
-      "sha256": "5a4895eea418d5731e23a2fb0733d3dbd3290cc45220caced50df08dc506f635"
+      "sha256": "492055b73871da5520a65d28a28f87448ff4e54fb63110763865549f7dd0de70"
     },
     {
       "path": "radar/WOCHE-VORLAGE.md",
@@ -150,7 +150,7 @@
     },
     {
       "path": "system/LEARNINGS.md",
-      "sha256": "c277f2a670bf07b481792732109a362dc476057ee39defca1b3bb80496ca1d9a"
+      "sha256": "f57c82f6d73608dd11966cb0e4fc902fd8cc51cc51404d00070effd24cbb8014"
     },
     {
       "path": "system/PROFIL.md",
