@@ -8,4 +8,6 @@ Der Ordner-Einstieg erklärt den richtigen Paket-Ordner und die Freigaben der Ap
 Die Gratis-Fassung führt Jugendliche in einen normalen berechtigten Chat, mit frisch geprüften Altersregeln und Anbieterquellen vom 27.11.2026.
 Als Nächstes kommen ein Lern-Coach für Schule, ein KI-Team für Studierende und eine Agenten-Werkstatt. Alle Pakete sammeln wir auf [github.com/bitemedigital](https://github.com/bitemedigital).
 
+Neu dazu: eine freiwillige Herzeige-Karte, Rückmeldung mit Stern-Hinweis und ein Unterrichtsablauf für Lehrkräfte.
+
 Vorgesehenes Release-Asset: `dist/KI-Start-Talents.zip`.

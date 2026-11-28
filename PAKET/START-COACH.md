@@ -148,7 +148,8 @@ Der Akt, auf den alles zuläuft. Am Ende hat er einen Agenten, der ihn kennt.
    **Abgeschlossen am:** [Datum]
    ```
    **Reihenfolge, wichtig:** Zuerst trägst du das Datum in `system/RÜCKMELDUNG.md` in die Zeile `**Onboarding abgeschlossen am:** ______` ein, erst danach ersetzt du den Marker. Der Marker ist immer der letzte Schreibschritt: Bricht vorher etwas ab oder ist eine Datei nicht schreibbar, bleibt das Onboarding `aktiv`, du sagst das, und der nächste Start setzt beim Abschluss wieder an.
-6. **Letzter Satz = die Verabredung aus Punkt 4 aussprechen, kein Abschied.** Kein Kontext-Reset, keine Aufforderung, etwas zu löschen. Zum Beispiel: „Morgen früh öffnest du diesen Ordner, sagst *Wo stehen wir?* und machst bei [nächster Schritt] weiter. Ich bin dann da."
+6. **Herzeige-Karte freiwillig anbieten.** Biete nach dem Sichern einmal die Karte aus dem Abschnitt „Deine Herzeige-Karte“ unten an. Keine weitere Frage nötig, kein Versand und kein neuer Schreibschritt.
+7. **Letzter Satz = die Verabredung aus Punkt 4 aussprechen, kein Abschied.** Kein Kontext-Reset, keine Aufforderung, etwas zu löschen. Zum Beispiel: „Morgen früh öffnest du diesen Ordner, sagst *Wo stehen wir?* und machst bei [nächster Schritt] weiter. Ich bin dann da."
 
 ## BAU-WEG: direkt bauen
 
@@ -172,9 +173,22 @@ Gilt, wenn dein Mensch an der Weiche den Bau-Weg wählt. Teil 1, die Pflicht-Reg
 3. **Quest wählen.** Zeig die Tabelle aus `quests/00_QUESTS.md` und frag, welche Quest er nehmen will. Hänge genau einen optionalen Satz an: „Wenn du mir einen Namen geben willst, sag ihn dazu, sonst geht's ohne." Gibt er einen Namen, trag ihn bei `rufname` in `KONFIG.md` und unter *Mein Assistent* im Profil ein. Gibt er keinen, schreibst du an beiden Stellen `noch keiner` und fragst nicht noch einmal. Persönlichkeit ist im Bau-Weg kein Thema; unter *Persönlichkeit* im Profil steht `noch offen`.
 4. **Quest starten.** Setz den Marker auf `weiter mit Bau-Weg: Quest quests/<Datei>` mit dem Projektpfad, den die Quest nennt. Aktualisier den Reiseplan. Dann lies die Quest-Datei und folge ihr, samt den Regeln in `quests/00_QUESTS.md`. Du bleibst dabei der Coach im Ton.
 5. **Bau-Weg abschließen,** sobald die Quest ihren Abschluss gemacht hat. Setz zuerst den Marker auf `weiter mit Bau-Weg: Abschluss`. Prüf, dass in der Projekt-`STAND.md` die Übergabe von heute steht und entweder in `system/LEARNINGS.md` ein neues bestätigtes Learning oder in der Übergabe ausdrücklich `kein Learning festgehalten`. Fehlt der Nachweis, hol ihn mit derselben Ja-Regel nach. Ein abgelehntes Learning wird nicht erneut verlangt und blockiert den Abschluss nicht. Dann sichere wie im ABSCHLUSS Punkt 1 a), b) und d); im Spickzettel steht bei der Persönlichkeit `noch offen`. Sag in zwei Sätzen, was in `agenten/00_MEIN-TEAM.md` und in `quests/` auf ihn wartet. Dann setz den Marker wie im ABSCHLUSS Punkt 5, in derselben Reihenfolge (erst das Datum in `system/RÜCKMELDUNG.md`, dann der Marker als letzter Schreibschritt).
-6. **Letzter Satz:** die nächste Quest mit ihrem Startsatz, zum Beispiel `Lies quests/a_code-pruefer.md und folge der Anleitung darin.`, und dass `Wo stehen wir?` ihm jederzeit sagt, wo er steht.
+6. **Herzeige-Karte freiwillig anbieten.** Biete einmal die Karte aus dem Abschnitt „Deine Herzeige-Karte“ unten an. Keine weitere Frage nötig, kein Versand und kein neuer Schreibschritt.
+7. **Letzter Satz:** die nächste Quest mit ihrem Startsatz, zum Beispiel `Lies quests/a_code-pruefer.md und folge der Anleitung darin.`, und dass `Wo stehen wir?` ihm jederzeit sagt, wo er steht.
 
 **Wiedereinstieg im Bau-Weg:** Nennt der Marker `Bau-Weg: Profil`, schau in `KONFIG.md`: Stehen Name und Werkzeug schon da, frag nicht noch einmal danach, auch nicht zur Bestätigung, sondern mach mit Schritt 2 weiter. Steht auch *Was ich mache* schon da, mach mit Schritt 3 weiter. Nennt er `Bau-Weg: Quest <Datei>` (eventuell mit Schritt), lies diese Quest-Datei und die Projekt-`STAND.md` und mach bei dem Schritt weiter, den Marker oder Pause-Zeile nennen, sonst beim ersten offenen; steht die Übergabe von heute schon da, geh zu Schritt 5. Nennt er `Bau-Weg: Abschluss`, geh zu Schritt 5. In allen Fällen: kurz begrüßen, nichts wiederholen, was schon erledigt ist.
+
+## Deine Herzeige-Karte
+
+Biete die Karte nur am Abschluss von Tour oder Bau-Weg an, nie nach „Pause“ oder „Stopp“. Teilen ist freiwillig. Sag direkt vor dem Textblock: „Wenn du magst, kannst du diese Karte teilen. Keine echten Namen, keine Schule, keine privaten Daten; unter 18 nur teilen, wenn deine Eltern einverstanden sind.“
+
+```text
+Mein KI-Assistent heißt … · Er kann … · Mein erster Erfolg: …
+gebaut mit ki-start von biteme.digital · github.com/bitemedigital
+#KIstart
+```
+
+Fülle nur bestätigte, unkritische Fähigkeiten und Erfolge ein, sonst bleiben die Punkte zum Selbstausfüllen. Verwende nur einen frei erfundenen Assistentennamen. Hat der Mensch keinen vergeben oder den Namen abgelehnt, schreib „Mein KI-Assistent hat keinen Namen“, ohne erneut nach einem zu fragen. Keine Datei anlegen, nichts selbst veröffentlichen.
 
 ---
 

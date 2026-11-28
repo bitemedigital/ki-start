@@ -2,6 +2,8 @@
 
 ## 1.1, 27.11.2026, unveröffentlichter Entwurf
 
+- Plus, 28.11.2026: freiwillige Herzeige-Karte am Tour- und Bauabschluss sowie in der Gratis-Fassung; GitHub-Rückmeldung und Stern-Hinweis; Unterrichtsablauf für Lehrkräfte.
+
 - Folgepakete in der Veröffentlichungsreihenfolge verlinkt. Herkunft auf README und Webseite vereinheitlicht, Impressum und Datenschutz direkt verlinkt.
 - Browser-Start nennt Pause und Stopp ausdrücklich. Bauanleitung ergänzt Versionswechsel, Prüfsummenabgleich und die Grenze der Download-Messung.
 - Runde 2: direkter Browser-Start, ZIP-Bau ohne vorhandene Zielarchive, ausdrücklicher Antigravity-Wiedereinstieg, Leseprobe im Zuckerl-Labor und Gegenprüfung vor dem Programmlauf.

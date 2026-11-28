@@ -62,6 +62,14 @@ Nach KI-Start folgen diese Pakete. Die Links sind vorgemerkt und können bis zur
 
 Das **[biteme-Regal](https://github.com/bitemedigital)** bündelt die verfügbaren Pakete.
 
+## Hat es dir geholfen?
+
+Gib dem Projekt gern einen Stern auf [GitHub](https://github.com/bitemedigital/ki-start). Was hat funktioniert, wo bist du hängen geblieben? Nutze die [Rückmeldungsvorlage](https://github.com/bitemedigital/ki-start/issues/new?template=rueckmeldung.yml). Rückmeldungen dort sind öffentlich: keine Namen, keine Screenshots privater Chats. Ohne GitHub-Konto erreichst du uns über das Kontaktformular auf [biteme.digital](https://biteme.digital).
+
+## Für Lehrkräfte
+
+[KI-Start in einer Unterrichtsstunde](LEHRKRAEFTE.md): ein Ablauf für 50 Minuten mit der Gratis-Fassung, Voraussetzungen und einem Ergebnis zum Mitnehmen.
+
 ## Herkunft und Teilen
 
 Entstanden zu einer Bildungs-Keynote von Jürgen Bogner in Wien. Gebaut von **[biteme.digital](https://biteme.digital)**. Kontakt und Feedback über die Website.

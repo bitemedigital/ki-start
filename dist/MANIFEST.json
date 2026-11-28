@@ -1,8 +1,8 @@
 {
   "version": "1.1",
   "archive": "KI-Start-Talents.zip",
-  "bytes": 72626,
-  "sha256": "800d7261d6e245e6db6a7e662beefbfadafb2f18608a7eb81ed9b74ecfa27ca1",
+  "bytes": 73587,
+  "sha256": "65ee964b83c13a89f36647808d5c3fa544a81cc0e47fd93905b0bfde8ed3bb15",
   "files": [
     {
       "path": "00_HIER-STARTEN.md",
@@ -14,7 +14,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "33b1a20c805c562a0c2622aadab31ee1ab4afca7830031033726df1efcfea702"
+      "sha256": "65f880cc2e1bfedb3c13e088b0e243bc2ced53c018c34369b10188f9104da7e9"
     },
     {
       "path": "CLAUDE.md",
@@ -22,7 +22,7 @@
     },
     {
       "path": "GRATIS-FASSUNG.md",
-      "sha256": "648c59671bba085a8327487d1b2c9407b6b1f9c93e849914eb7e8cc0bc19c1f6"
+      "sha256": "3f9bf119cb56bd127e321ac2b87368327322ca05c5ae5fce4b5cd7da7ed045b3"
     },
     {
       "path": "KONFIG.md",
@@ -42,7 +42,7 @@
     },
     {
       "path": "START-COACH.md",
-      "sha256": "1068e233684809965ae05ea2349c7e4988ec325df9dec98eaf063268e3a199f4"
+      "sha256": "053ad312d98f0a08eac23e038ac3f50922f0ac04e0b03de6357c6e12f5319f9c"
     },
     {
       "path": "agenten/00_MEIN-TEAM.md",

@@ -1,0 +1,31 @@
+name: Rückmeldung
+description: Sag uns, was geholfen hat und wo du hängen geblieben bist.
+title: "Rückmeldung: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke fürs Ausprobieren! Diese Rückmeldung ist öffentlich.
+        Keine Namen, keine Screenshots privater Chats und keine privaten Daten.
+        Lass auch Schulnamen und Kontodaten weg.
+  - type: input
+    id: geraet-system
+    attributes:
+      label: Gerät und System
+      description: Nur die Geräteart und das Betriebssystem, kein Gerätename.
+      placeholder: Zum Beispiel Laptop mit Windows 11
+  - type: input
+    id: ki-werkzeug
+    attributes:
+      label: KI-Werkzeug
+      placeholder: Zum Beispiel ChatGPT im Browser
+  - type: textarea
+    id: haenger
+    attributes:
+      label: Wo bist du hängen geblieben?
+      description: Nenne den Schritt aus der Anleitung. Falls alles lief, schreib das gern.
+  - type: textarea
+    id: gut
+    attributes:
+      label: Was war gut?
+      description: Was hat dir geholfen oder was konntest du am Ende?
