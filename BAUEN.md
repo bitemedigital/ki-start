@@ -8,13 +8,11 @@ Bitte deine KI im Arbeitsordner:
 
 Das Skript nutzt nur die Python-Standardbibliothek und baut auch aus einem frischen Klon ohne vorhandene ZIP-Dateien. Fehlende Zielordner und Archive legt es an. Es erzeugt `dist/KI-Start-Talents.zip`, eine identische Kopie unter `docs/`, ein Manifest mit Dateihashes und `SHA256SUMS.txt`. Ein oberster Ordner `KI-Start-Talents/` bleibt erhalten. Das Manifest benennt Version und Archiv-Hash. Gleiche Quellen erzeugen dasselbe ZIP.
 
-Die Download-Links in README und Webseite zeigen bewusst auf das Asset des neuesten GitHub-Releases. Vor der Veröffentlichung von Version 1.1 liefern diese Links noch die bisherige Fassung. Die lokale neue Fassung liegt unter `dist/`. ZIP, Webseite und Release müssen bei der späteren Veröffentlichung zusammenpassen.
+Die Download-Links in README und Webseite zeigen bewusst auf das Asset des neuesten GitHub-Releases. Seit 28.11.2026 ist das Version 1.1 (Release `v1.1`, Asset `KI-Start-Talents.zip`).
 
-Vor Veröffentlichung braucht es einen frischen Mensch-Durchlauf auf Mac und Windows, eine unabhängige Abnahme und die Freigabe des Eigentümers. Es wurde hier kein Release erzeugt.
+## Veröffentlichung vorbereiten (für künftige Versionen)
 
-## Veröffentlichung vorbereiten
-
-Die Reihenfolge ist: KI-Start v1.1, dann [lern-coach](https://github.com/bitemedigital/lern-coach), dann [ki-team](https://github.com/bitemedigital/ki-team) und [agenten-werkstatt](https://github.com/bitemedigital/agenten-werkstatt). Das [Profil-Regal](https://github.com/bitemedigital) wird zuletzt aktualisiert. Vorgemerkte Links können bis dahin noch ins Leere führen.
+Weitere Pakete erscheinen nach und nach im [Regal](https://github.com/bitemedigital). Verlinke ein Paket erst, wenn es dort veröffentlicht ist.
 
 Nach den Durchläufen und der Freigabe erfolgt die Veröffentlichung von KI-Start als ein zusammengehöriger Versionswechsel:
 
