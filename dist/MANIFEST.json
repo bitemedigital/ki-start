@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "archive": "KI-Start-Talents.zip",
-  "bytes": 72609,
-  "sha256": "8fb8537add58a62e6b5057fb31b741954d191d62c466d7e44db8689d9bc9a922",
+  "bytes": 72626,
+  "sha256": "800d7261d6e245e6db6a7e662beefbfadafb2f18608a7eb81ed9b74ecfa27ca1",
   "files": [
     {
       "path": "00_HIER-STARTEN.md",
-      "sha256": "f60627972d8784bb71c2aae8e1272e06e18890fbe21fc026648646eca53932ba"
+      "sha256": "17214f80643d2fc632422da6c22d0f15163da26cdd195662dbdad88865381382"
     },
     {
       "path": "AGENTS.md",
